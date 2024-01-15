@@ -9,4 +9,3 @@
 
 # Training:WWW-Robots
 1. D'abord changer l'Url de page en mettant 'robots.txt' a la racine (https://www.wechall.net/robots.txt).
-2. Apres avoir fait cela ,nous accédons a un 
