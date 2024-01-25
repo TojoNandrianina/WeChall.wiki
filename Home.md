@@ -28,8 +28,20 @@ Notre solution se trouve dans le fichier cacher '.bash_history'.
 
 ![image](https://github.com/TojoNandrianina/WeChall/assets/152984558/ff20c3f7-7c78-4369-b3d8-3d708e885f73)
 
-## Level 4  
+## Level 4 :
+-Pour cette level , on va d'abord aller dans le dossier /04_Kwisatz , puis voir le contenu . Dans le contenu on a un fichier README.nfo et dans ce fichier il y a un message qui nous dit d'aller voir dans ~ .
 
+![image](https://github.com/TojoNandrianina/WeChall/assets/152984558/a7cd503d-e5d1-40c5-afc6-a5d23bdcf7af)
+
+-On va donc vers '~', on entre dans le dossier /level/04_Kwisatz et pour finir lire le contenu du fichier README2.md pour trouver notre solution.
+
+![image](https://github.com/TojoNandrianina/WeChall/assets/152984558/5dd470cb-a232-434b-af42-e7691bfc3f0f)
+
+## Level 5 :
+-Pour le level 5 , on entre dans le dossier /home/level/05_privacy et lire le contenu de l'unique fichier dans ce dossier.
+
+![image](https://github.com/TojoNandrianina/WeChall/assets/152984558/6ad739bd-c669-4972-abed-a83c2e857a97)
+ 
 
 
  
